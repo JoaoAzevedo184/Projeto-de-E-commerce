@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechShop - Sua Loja de Tecnologia</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">TechShop</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="assets/html/produtos.html">Produtos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Ofertas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contato</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex">
+                        <a href="assets/html/carrinho.html" class="btn btn-outline-light me-2">
+                            <i class="fas fa-shopping-cart"></i> Carrinho <span class="badge bg-danger">0</span>
+                        </a>
+                        <a href="#" class="btn btn-outline-light">
+                            <i class="fas fa-user"></i> Login
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Banner principal / Carrossel -->
+    <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="assets/img/notebook2.png" class="d-block w-100" alt="Ofertas Especiais">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2>Ofertas Especiais</h2>
+                    <p>Confira nossas promoções com até 50% de desconto</p>
+                    <a href="assets/html/produtos.html" class="btn btn-primary">Ver Ofertas</a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="assets/img/notebook3.png" class="d-block w-100" alt="Novos Produtos">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2>Novos Produtos</h2>
+                    <p>Conheça os lançamentos que acabaram de chegar</p>
+                    <a href="assets/html/produtos.html" class="btn btn-success">Ver Novidades</a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="assets/img/celular1.png" class="d-block w-100" alt="Frete Grátis">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2>Frete Grátis</h2>
+                    <p>Em compras acima de R$ 300,00 para todo o Brasil</p>
+                    <a href="#" class="btn btn-danger">Saiba Mais</a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <!-- Categorias em destaque -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Categorias em Destaque</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="assets/img/celular1.png" class="card-img-top" alt="Smartphones">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Smartphones</h5>
+                            <p class="card-text">Os melhores smartphones do mercado com os melhores preços.</p>
+                            <a href="#" class="btn btn-primary">Ver Produtos</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="assets/img/notebook2.png" class="card-img-top" alt="Notebooks">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Notebooks</h5>
+                            <p class="card-text">Notebooks para trabalho, estudo e jogos com as melhores configurações.</p>
+                            <a href="#" class="btn btn-primary">Ver Produtos</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="assets/img/fone1.png" class="card-img-top" alt="Acessórios">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Acessórios</h5>
+                            <p class="card-text">Acessórios para complementar seus dispositivos e melhorar sua experiência.</p>
+                            <a href="#" class="btn btn-primary">Ver Produtos</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produtos em destaque -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Produtos em Destaque</h2>
+            <div class="row g-4">
+                <!-- Produto 1 -->
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <div class="badge bg-danger position-absolute top-0 end-0 m-2">-15%</div>
+                        <img src="assets/img/celular1.png" class="card-img-top" alt="Produto 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Smartphone XYZ</h5>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="text-muted text-decoration-line-through">R$ 2.499,00</span>
+                                <span class="fw-bold text-danger">R$ 2.124,15</span>
+                            </div>
+                            <p class="card-text">Smartphone com 128GB, 8GB RAM, tela AMOLED de 6.5".</p>
+                        </div>
+                        <div class="card-footer d-flex justify-content-between bg-white pt-0 border-top-0">
+                            <a href="assets/html/produto-detalhe.html" class="btn btn-sm btn-outline-secondary">Detalhes</a>
+                            <button class="btn btn-sm btn-primary">Adicionar ao Carrinho</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Produto 2 -->
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <img src="assets/img/notebook3.png" class="card-img-top" alt="Produto 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Notebook ABC</h5>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="fw-bold">R$ 4.299,00</span>
+                            </div>
+                            <p class="card-text">Notebook com Intel i5, 16GB RAM, SSD 512GB, tela 15.6".</p>
+                        </div>
+                        <div class="card-footer d-flex justify-content-between bg-white pt-0 border-top-0">
+                            <a href="assets/html/produto-detalhe.html" class="btn btn-sm btn-outline-secondary">Detalhes</a>
+                            <button class="btn btn-sm btn-primary">Adicionar ao Carrinho</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Produto 3 -->
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <div class="badge bg-success position-absolute top-0 end-0 m-2">Novo</div>
+                        <img src="assets/img/fone1.png" class="card-img-top" alt="Produto 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Fone de Ouvido DEF</h5>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="fw-bold">R$ 349,90</span>
+                            </div>
+                            <p class="card-text">Fone de ouvido sem fio com cancelamento de ruído ativo.</p>
+                        </div>
+                        <div class="card-footer d-flex justify-content-between bg-white pt-0 border-top-0">
+                            <a href="assets/html/produto-detalhe.html" class="btn btn-sm btn-outline-secondary">Detalhes</a>
+                            <button class="btn btn-sm btn-primary">Adicionar ao Carrinho</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Produto 4 -->
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <img src="assets/img/notebook2.png" class="card-img-top" alt="Produto 4">
+                        <div class="card-body">
+                            <h5 class="card-title">Smartwatch GHI</h5>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="fw-bold">R$ 899,00</span>
+                            </div>
+                            <p class="card-text">Smartwatch com monitoramento cardíaco, GPS e bateria de longa duração.</p>
+                        </div>
+                        <div class="card-footer d-flex justify-content-between bg-white pt-0 border-top-0">
+                            <a href="assets/html/produto-detalhe.html" class="btn btn-sm btn-outline-secondary">Detalhes</a>
+                            <button class="btn btn-sm btn-primary">Adicionar ao Carrinho</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="produtos.html" class="btn btn-lg btn-outline-primary">Ver Todos os Produtos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3 text-center">
+                    <div class="mb-3">
+                        <i class="fas fa-truck fa-3x text-primary"></i>
+                    </div>
+                    <h5>Frete Grátis</h5>
+                    <p class="text-muted">Para compras acima de R$ 300,00</p>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="mb-3">
+                        <i class="fas fa-credit-card fa-3x text-primary"></i>
+                    </div>
+                    <h5>Pagamento Seguro</h5>
+                    <p class="text-muted">Diversas formas de pagamento</p>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="mb-3">
+                        <i class="fas fa-exchange-alt fa-3x text-primary"></i>
+                    </div>
+                    <h5>Troca Garantida</h5>
+                    <p class="text-muted">7 dias para troca ou devolução</p>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="mb-3">
+                        <i class="fas fa-headset fa-3x text-primary"></i>
+                    </div>
+                    <h5>Suporte 24/7</h5>
+                    <p class="text-muted">Atendimento todos os dias</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 text-center">
+                    <h3>Inscreva-se em nossa Newsletter</h3>
+                    <p class="mb-4">Receba ofertas exclusivas e novidades diretamente no seu e-mail.</p>
+                    <form class="row g-2 justify-content-center">
+                        <div class="col-md-8">
+                            <input type="email" class="form-control form-control-lg" placeholder="Seu melhor e-mail">
+                        </div>
+                        <div class="col-md-auto">
+                            <button type="submit" class="btn btn-light btn-lg">Inscrever-se</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <h5>TechShop</h5>
+                    <p>Sua loja de tecnologia com os melhores preços e produtos de qualidade.</p>
+                    <div class="d-flex gap-3 mt-3">
+                        <a href="#" class="text-white"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <h5>Links Rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-decoration-none text-white">Home</a></li>
+                        <li><a href="produtos.html" class="text-decoration-none text-white">Produtos</a></li>
+                        <li><a href="#" class="text-decoration-none text-white">Sobre Nós</a></li>
+                        <li><a href="#" class="text-decoration-none text-white">Contato</a></li>
+                        <li><a href="#" class="text-decoration-none text-white">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Categorias</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-decoration-none text-white">Smartphones</a></li>
+                        <li><a href="#" class="text-decoration-none text-white">Notebooks</a></li>
+                        <li><a href="#" class="text-decoration-none text-white">Tablets</a></li>
+                        <li><a href="#" class="text-decoration-none text-white">Acessórios</a></li>
+                        <li><a href="#" class="text-decoration-none text-white">Periféricos</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Contato</h5>
+                    <address>
+                        <p><i class="fas fa-map-marker-alt me-2"></i> Av. Tecnologia, 1000 - São Paulo/SP</p>
+                        <p><i class="fas fa-phone me-2"></i> (11) 1234-5678</p>
+                        <p><i class="fas fa-envelope me-2"></i> contato@techshop.com.br</p>
+                    </address>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-md-0">© 2023 TechShop. Todos os direitos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <img src="https://via.placeholder.com/300x30/ffffff/000000?text=Formas+de+Pagamento" alt="Formas de Pagamento" class="img-fluid" style="max-width: 300px;">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- JS personalizado -->
+    <script src="assets/js/scripts.js"></script>
+</body>
+</html>

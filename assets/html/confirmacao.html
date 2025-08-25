@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmação de Pedido - TechShop</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="../../index.html">TechShop</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="../../index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="produtos.html">Produtos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Ofertas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contato</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex">
+                        <a href="carrinho.html" class="btn btn-outline-light me-2">
+                            <i class="fas fa-shopping-cart"></i> Carrinho <span class="badge bg-danger">0</span>
+                        </a>
+                        <a href="#" class="btn btn-outline-light">
+                            <i class="fas fa-user"></i> Login
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="bg-light py-2">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="carrinho.html">Carrinho de Compras</a></li>
+                    <li class="breadcrumb-item"><a href="checkout.html">Checkout</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Confirmação</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Conteúdo principal -->
+    <div class="container py-5">
+        <!-- Indicador de progresso -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <div class="position-relative checkout-progress">
+                    <div class="progress" style="height: 1px;">
+                        <div class="progress-bar" role="progressbar" style="width: 100%;"></div>
+                    </div>
+                    <div class="position-absolute top-0 start-0 translate-middle">
+                        <button class="btn btn-primary rounded-pill" disabled>1</button>
+                    </div>
+                    <div class="position-absolute top-0 start-50 translate-middle">
+                        <button class="btn btn-primary rounded-pill" disabled>2</button>
+                    </div>
+                    <div class="position-absolute top-0 start-100 translate-middle">
+                        <button class="btn btn-primary rounded-pill" disabled>3</button>
+                    </div>
+                    <div class="d-flex justify-content-between mt-2">
+                        <span>Endereço</span>
+                        <span>Pagamento</span>
+                        <span>Confirmação</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <!-- Mensagem de sucesso -->
+                <div class="card border-success mb-4">
+                    <div class="card-body text-center py-5">
+                        <div class="mb-4">
+                            <i class="fas fa-check-circle text-success" style="font-size: 5rem;"></i>
+                        </div>
+                        <h2 class="mb-3">Pedido Confirmado!</h2>
+                        <p class="lead mb-1">Seu pedido #TEC78945612 foi realizado com sucesso.</p>
+                        <p class="mb-4">Enviamos um e-mail de confirmação para <strong>seu-email@exemplo.com</strong></p>
+                        <div class="d-grid gap-2 col-md-6 mx-auto">
+                            <a href="index.html" class="btn btn-primary btn-lg">
+                                Continuar Comprando
+                            </a>
+                            <a href="#" class="btn btn-outline-secondary">
+                                Acompanhar Pedido
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Detalhes do pedido -->
+                <div class="card mb-4">
+                    <div class="card-header bg-primary text-white">
+                        <h5 class="mb-0">Detalhes do Pedido</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="row mb-4">
+                            <div class="col-md-6">
+                                <h6>Informações do Cliente</h6>
+                                <p class="mb-1">João Silva</p>
+                                <p class="mb-1">joao.silva@exemplo.com</p>
+                                <p class="mb-0">(11) 98765-4321</p>
+                            </div>
+                            <div class="col-md-6">
+                                <h6>Informações de Entrega</h6>
+                                <p class="mb-1">Avenida Paulista, 1000, Apto 123</p>
+                                <p class="mb-1">Bela Vista, São Paulo - SP</p>
+                                <p class="mb-0">CEP: 01310-100</p>
+                            </div>
+                        </div>
+                        
+                        <div class="row mb-4">
+                            <div class="col-md-6">
+                                <h6>Método de Pagamento</h6>
+                                <p class="mb-1">
+                                    <i class="fab fa-cc-visa me-2"></i>Cartão de Crédito (final 1234)
+                                </p>
+                                <p class="mb-0">12x de R$ 281,09 sem juros</p>
+                            </div>
+                            <div class="col-md-6">
+                                <h6>Método de Entrega</h6>
+                                <p class="mb-1">Entrega Padrão (3-5 dias úteis)</p>
+                                <p class="mb-0">Previsão de entrega: 15/07/2023</p>
+                            </div>
+                        </div>
+                        
+                        <h6 class="mb-3">Itens do Pedido</h6>
+                        <div class="table-responsive">
+                            <table class="table table-bordered">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Produto</th>
+                                        <th class="text-center">Quantidade</th>
+                                        <th class="text-end">Preço</th>
+                                        <th class="text-end">Subtotal</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <div class="d-flex align-items-center">
+                                                <img src="../img/celular1.png" class="img-fluid rounded me-2" alt="Smartphone XYZ">
+                                                <div>
+                                                    <h6 class="mb-0">Smartphone XYZ</h6>
+                                                    <small class="text-muted">Preto, 128GB</small>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td class="text-center">1</td>
+                                        <td class="text-end">R$ 2.124,15</td>
+                                        <td class="text-end">R$ 2.124,15</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="d-flex align-items-center">
+                                                <img src="../img/notebook2.png" class="img-fluid rounded me-2" alt="Smartwatch GHI">
+                                                <div>
+                                                    <h6 class="mb-0">Smartwatch GHI</h6>
+                                                    <small class="text-muted">Preto</small>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td class="text-center">1</td>
+                                        <td class="text-end">R$ 899,00</td>
+                                        <td class="text-end">R$ 899,00</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="d-flex align-items-center">
+                                                <img src="../img/fone1.png" class="img-fluid rounded me-2" alt="Fone de Ouvido DEF">
+                                                <div>
+                                                    <h6 class="mb-0">Fone de Ouvido DEF</h6>
+                                                    <small class="text-muted">Branco</small>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td class="text-center">1</td>
+                                        <td class="text-end">R$ 349,90</td>
+                                        <td class="text-end">R$ 349,90</td>
+                                    </tr>
+                                </tbody>
+                                <tfoot>
+                                    <tr>
+                                        <td colspan="3" class="text-end">Subtotal</td>
+                                        <td class="text-end">R$ 3.373,05</td>
+                                    </tr>
+                                    <tr>
+                                        <td colspan="3" class="text-end">Desconto</td>
+                                        <td class="text-end text-success">-R$ 0,00</td>
+                                    </tr>
+                                    <tr>
+                                        <td colspan="3" class="text-end">Frete</td>
+                                        <td class="text-end text-success">Grátis</td>
+                                    </tr>
+                                    <tr>
+                                        <td colspan="3" class="text-end fw-bold">Total</td>
+                                        <td class="text-end fw-bold">R$ 3.373,05</td>
+                                    </tr>
+                                </tfoot>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Próximos passos -->
+                <div class="card mb-4">
+                    <div class="card-header bg-light">
+                        <h5 class="mb-0">Próximos Passos</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-3 text-center mb-3 mb-md-0">
+                                <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 60px; height: 60px;">
+                                    <i class="fas fa-check-circle fa-2x"></i>
+                                </div>
+                                <h6>Pedido Confirmado</h6>
+                                <p class="small text-muted">12/07/2023</p>
+                            </div>
+                            <div class="col-md-3 text-center mb-3 mb-md-0">
+                                <div class="rounded-circle bg-secondary text-white d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 60px; height: 60px;">
+                                    <i class="fas fa-box fa-2x"></i>
+                                </div>
+                                <h6>Em Preparação</h6>
+                                <p class="small text-muted">Em breve</p>
+                            </div>
+                            <div class="col-md-3 text-center mb-3 mb-md-0">
+                                <div class="rounded-circle bg-secondary text-white d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 60px; height: 60px;">
+                                    <i class="fas fa-shipping-fast fa-2x"></i>
+                                </div>
+                                <h6>Em Transporte</h6>
+                                <p class="small text-muted">Em breve</p>
+                            </div>
+                            <div class="col-md-3 text-center">
+                                <div class="rounded-circle bg-secondary text-white d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 60px; height: 60px;">
+                                    <i class="fas fa-home fa-2x"></i>
+                                </div>
+                                <h6>Entregue</h6>
+                                <p class="small text-muted">Previsão: 15/07/2023</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Informações adicionais -->
+                <div class="card mb-4">
+                    <div class="card-body">
+                        <h5 class="mb-3">Informações Importantes</h5>
+                        <div class="accordion" id="accordionInfo">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                                        Como acompanhar meu pedido?
+                                    </button>
+                                </h2>
+                                <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionInfo">
+                                    <div class="accordion-body">
+                                        Você pode acompanhar seu pedido a qualquer momento acessando a seção "Meus Pedidos" na sua conta. Além disso, enviaremos atualizações por e-mail sobre o status do seu pedido. Quando o pedido for enviado, você receberá um código de rastreamento para acompanhar a entrega em tempo real.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                                        Política de cancelamento
+                                    </button>
+                                </h2>
+                                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionInfo">
+                                    <div class="accordion-body">
+                                        Você pode cancelar seu pedido em até 24 horas após a confirmação, desde que o mesmo não tenha sido enviado. Para solicitar o cancelamento, acesse a seção "Meus Pedidos" na sua conta ou entre em contato com nosso atendimento ao cliente. O reembolso será processado em até 7 dias úteis, de acordo com a forma de pagamento utilizada.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                                        Política de trocas e devoluções
+                                    </button>
+                                </h2>
+                                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionInfo">
+                                    <div class="accordion-body">
+                                        Você tem até 7 dias após o recebimento do produto para solicitar a troca ou devolução. Os produtos devem estar em perfeito estado, sem sinais de uso, com embalagem original e todos os acessórios. Para iniciar o processo, acesse a seção "Meus Pedidos" na sua conta ou entre em contato com nosso atendimento ao cliente. Os custos de envio para devolução são de responsabilidade da TechShop em caso de defeito, ou do cliente em caso de arrependimento.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Suporte ao cliente -->
+                <div class="card mb-4">
+                    <div class="card-body">
+                        <div class="row align-items-center">
+                            <div class="col-md-8">
+                                <h5 class="mb-2">Precisa de ajuda com seu pedido?</h5>
+                                <p class="mb-md-0">Nossa equipe de suporte está disponível 24/7 para ajudar com qualquer dúvida.</p>
+                            </div>
+                            <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                                <a href="#" class="btn btn-outline-primary me-2">
+                                    <i class="fas fa-comments me-2"></i>Chat
+                                </a>
+                                <a href="#" class="btn btn-outline-primary">
+                                    <i class="fas fa-phone-alt me-2"></i>Ligar
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Produtos recomendados -->
+                <h4 class="mb-3">Você também pode gostar</h4>
+                <div class="row row-cols-1 row-cols-md-4 g-4 mb-4">
+                    <!-- Produto 1 -->
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="https://via.placeholder.com/300x300/20c997/ffffff?text=ABC" class="card-img-top" alt="Produto ABC">
+                            <div class="card-body">
+                                <h5 class="card-title">Tablet ABC</h5>
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="fw-bold text-primary">R$ 1.299,00</span>
+                                    <span class="text-decoration-line-through text-muted">R$ 1.499,00</span>
+                                </div>
+                                <div class="d-grid">
+                                    <a href="#" class="btn btn-outline-primary">Ver Detalhes</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Produto 2 -->
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="https://via.placeholder.com/300x300/fd7e14/ffffff?text=JKL" class="card-img-top" alt="Produto JKL">
+                            <div class="card-body">
+                                <h5 class="card-title">Câmera JKL</h5>
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="fw-bold text-primary">R$ 2.499,00</span>
+                                    <span class="text-decoration-line-through text-muted">R$ 2.799,00</span>
+                                </div>
+                                <div class="d-grid">
+                                    <a href="#" class="btn btn-outline-primary">Ver Detalhes</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Produto 3 -->
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="https://via.placeholder.com/300x300/6610f2/ffffff?text=MNO" class="card-img-top" alt="Produto MNO">
+                            <div class="card-body">
+                                <h5 class="card-title">Caixa de Som MNO</h5>
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="fw-bold text-primary">R$ 399,00</span>
+                                    <span class="text-decoration-line-through text-muted">R$ 499,00</span>
+                                </div>
+                                <div class="d-grid">
+                                    <a href="#" class="btn btn-outline-primary">Ver Detalhes</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Produto 4 -->
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="https://via.placeholder.com/300x300/e83e8c/ffffff?text=PQR" class="card-img-top" alt="Produto PQR">
+                            <div class="card-body">
+                                <h5 class="card-title">Fone Bluetooth PQR</h5>
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="fw-bold text-primary">R$ 249,00</span>
+                                    <span class="text-decoration-line-through text-muted">R$ 299,00</span>
+                                </div>
+                                <div class="d-grid">
+                                    <a href="#" class="btn btn-outline-primary">Ver Detalhes</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <h5>TechShop</h5>
+                    <p>Sua loja de tecnologia com os melhores preços e produtos de qualidade.</p>
+                    <div class="d-flex gap-3 mt-3">
+                        <a href="#" class="text-white"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <h5>Links Rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-decoration-none text-white">Home</a></li>
+                        <li><a href="produtos.html" class="text-decoration-none text-white">Produtos</a></li>
+                        <li><a href="#" class="text-decoration-none text-white">Sobre Nós</a></li>
+                        <li><a href="#" class="text-decoration-none text-white">Contato</a></li>
+                        <li><a href="#" class="text-decoration-none text-white">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Categorias</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-decoration-none text-white">Smartphones</a></li>
+                        <li><a href="#" class="text-decoration-none text-white">Notebooks</a></li>
+                        <li><a href="#" class="text-decoration-none text-white">Tablets</a></li>
+                        <li><a href="#" class="text-decoration-none text-white">Acessórios</a></li>
+                        <li><a href="#" class="text-decoration-none text-white">Periféricos</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Contato</h5>
+                    <address>
+                        <p><i class="fas fa-map-marker-alt me-2"></i> Av. Tecnologia, 1000 - São Paulo/SP</p>
+                        <p><i class="fas fa-phone me-2"></i> (11) 1234-5678</p>
+                        <p><i class="fas fa-envelope me-2"></i> contato@techshop.com.br</p>
+                    </address>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-md-0">© 2023 TechShop. Todos os direitos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <img src="https://via.placeholder.com/300x30/ffffff/000000?text=Formas+de+Pagamento" alt="Formas de Pagamento" class="img-fluid" style="max-width: 300px;">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- JS personalizado -->
+    <script src="../js/scripts.js"></script>
+</body>
+</html>

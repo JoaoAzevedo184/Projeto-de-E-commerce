@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smartphone XYZ - TechShop</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="../../index.html">TechShop</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="../../index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="produtos.html">Produtos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Ofertas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contato</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex">
+                        <a href="carrinho.html" class="btn btn-outline-light me-2">
+                            <i class="fas fa-shopping-cart"></i> Carrinho <span class="badge bg-danger">0</span>
+                        </a>
+                        <a href="#" class="btn btn-outline-light">
+                            <i class="fas fa-user"></i> Login
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="bg-light py-2">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="produtos.html">Produtos</a></li>
+                    <li class="breadcrumb-item"><a href="produtos.html">Smartphones</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Smartphone XYZ</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Conteúdo principal -->
+    <div class="container py-5">
+        <div class="row">
+            <!-- Galeria de imagens -->
+            <div class="col-md-6 mb-4">
+                <div class="card border-0 shadow-sm">
+                    <div class="badge bg-danger position-absolute top-0 end-0 m-3 fs-6">-15%</div>
+                    <div id="productCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="2"></button>
+                            <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="3"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="../img/celular1.png" class="d-block w-100" alt="Smartphone XYZ Frontal">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="../img/celular1.png" class="d-block w-100" alt="Smartphone XYZ Traseira">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="../img/celular1.png" class="d-block w-100" alt="Smartphone XYZ Lateral">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="../img/celular1.png" class="d-block w-100" alt="Smartphone XYZ Caixa">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+                    <div class="row g-2 mt-2 px-2 pb-2">
+                        <div class="col-3">
+                            <img src="../img/celular1.png" class="img-thumbnail" alt="Thumbnail 1" data-bs-target="#productCarousel" data-bs-slide-to="0">
+                        </div>
+                        <div class="col-3">
+                            <img src="../img/celular1.png" class="img-thumbnail" alt="Thumbnail 2" data-bs-target="#productCarousel" data-bs-slide-to="1">
+                        </div>
+                        <div class="col-3">
+                            <img src="../img/celular1.png" class="img-thumbnail" alt="Thumbnail 3" data-bs-target="#productCarousel" data-bs-slide-to="2">
+                        </div>
+                        <div class="col-3">
+                            <img src="../img/celular1.png" class="img-thumbnail" alt="Thumbnail 4" data-bs-target="#productCarousel" data-bs-slide-to="3">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Informações do produto -->
+            <div class="col-md-6">
+                <h1 class="mb-2">Smartphone XYZ</h1>
+                <div class="mb-3">
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star-half-alt text-warning"></i>
+                    <span class="ms-1">(45 avaliações)</span>
+                </div>
+                <div class="mb-3">
+                    <span class="text-muted text-decoration-line-through fs-5">R$ 2.499,00</span>
+                    <span class="fw-bold text-danger fs-2 ms-2">R$ 2.124,15</span>
+                    <span class="badge bg-danger ms-2">Economia de R$ 374,85</span>
+                </div>
+                <p>Smartphone com 128GB, 8GB RAM, tela AMOLED de 6.5", câmera tripla de 64MP + 12MP + 8MP e bateria de 5000mAh.</p>
+                
+                <div class="mb-4">
+                    <h5>Cor:</h5>
+                    <div class="d-flex gap-2">
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="color" id="colorBlack" checked>
+                            <label class="form-check-label" for="colorBlack">Preto</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="color" id="colorBlue">
+                            <label class="form-check-label" for="colorBlue">Azul</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="color" id="colorSilver">
+                            <label class="form-check-label" for="colorSilver">Prata</label>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <h5>Armazenamento:</h5>
+                    <div class="d-flex gap-2">
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="storage" id="storage64">
+                            <label class="form-check-label" for="storage64">64GB</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="storage" id="storage128" checked>
+                            <label class="form-check-label" for="storage128">128GB</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="storage" id="storage256">
+                            <label class="form-check-label" for="storage256">256GB</label>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <div class="d-flex align-items-center">
+                        <h5 class="mb-0 me-3">Quantidade:</h5>
+                        <div class="input-group" style="width: 130px;">
+                            <button class="btn btn-outline-secondary" type="button" id="decreaseQuantity">-</button>
+                            <input type="text" class="form-control text-center" value="1" id="quantity">
+                            <button class="btn btn-outline-secondary" type="button" id="increaseQuantity">+</button>
+                        </div>
+                        <span class="ms-3 text-success">Em estoque</span>
+                    </div>
+                </div>
+                
+                <div class="d-grid gap-2">
+                    <button class="btn btn-primary btn-lg">Adicionar ao Carrinho</button>
+                    <button class="btn btn-outline-secondary btn-lg">Comprar Agora</button>
+                </div>
+                
+                <div class="mt-4">
+                    <div class="d-flex align-items-center mb-2">
+                        <i class="fas fa-truck text-primary me-2"></i>
+                        <span>Frete grátis para todo o Brasil</span>
+                    </div>
+                    <div class="d-flex align-items-center mb-2">
+                        <i class="fas fa-credit-card text-primary me-2"></i>
+                        <span>Até 12x sem juros no cartão</span>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <i class="fas fa-exchange-alt text-primary me-2"></i>
+                        <span>7 dias para troca ou devolução</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Descrição e detalhes do produto -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <ul class="nav nav-tabs" id="productTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="description-tab" data-bs-toggle="tab" data-bs-target="#description" type="button" role="tab">Descrição</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="specs-tab" data-bs-toggle="tab" data-bs-target="#specs" type="button" role="tab">Especificações</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="reviews-tab" data-bs-toggle="tab" data-bs-target="#reviews" type="button" role="tab">Avaliações (45)</button>
+                    </li>
+                </ul>
+                <div class="tab-content p-4 border border-top-0 rounded-bottom" id="productTabsContent">
+                    <!-- Descrição -->
+                    <div class="tab-pane fade show active" id="description" role="tabpanel">
+                        <h4>Smartphone XYZ - A Revolução em Suas Mãos</h4>
+                        <p>O Smartphone XYZ redefine o conceito de smartphone com sua combinação perfeita de design elegante e tecnologia de ponta. Com uma tela AMOLED de 6.5 polegadas, você terá uma experiência visual imersiva com cores vibrantes e detalhes nítidos.</p>
+                        
+                        <p>Equipado com um poderoso processador octa-core e 8GB de RAM, o XYZ oferece desempenho excepcional para multitarefas, jogos e aplicativos exigentes. Seus 128GB de armazenamento interno garantem espaço de sobra para todos os seus aplicativos, fotos, vídeos e arquivos.</p>
+                        
+                        <p>Capture momentos inesquecíveis com o sistema de câmera tripla de última geração. A câmera principal de 64MP com estabilização óptica de imagem, combinada com uma ultra-wide de 12MP e uma teleobjetiva de 8MP, permite fotografias profissionais em qualquer situação. A câmera frontal de 32MP garante selfies perfeitas mesmo em condições de pouca luz.</p>
+                        
+                        <p>A bateria de 5000mAh proporciona autonomia para o dia inteiro, mesmo com uso intenso. E quando precisar recarregar, a tecnologia de carregamento rápido de 33W leva sua bateria de 0 a 60% em apenas 30 minutos.</p>
+                        
+                        <p>O XYZ roda a versão mais recente do sistema operacional, com interface intuitiva e recursos de inteligência artificial que aprendem seus hábitos para otimizar o desempenho e a duração da bateria.</p>
+                        
+                        <p>Resistente à água e poeira com certificação IP68, o Smartphone XYZ é o companheiro perfeito para todas as suas aventuras.</p>
+                    </div>
+                    
+                    <!-- Especificações -->
+                    <div class="tab-pane fade" id="specs" role="tabpanel">
+                        <h4>Especificações Técnicas</h4>
+                        <div class="table-responsive">
+                            <table class="table table-striped">
+                                <tbody>
+                                    <tr>
+                                        <th scope="row" class="w-25">Processador</th>
+                                        <td>Octa-core 2.4GHz</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Memória RAM</th>
+                                        <td>8GB LPDDR5</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Armazenamento</th>
+                                        <td>128GB (expansível até 1TB via microSD)</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Tela</th>
+                                        <td>AMOLED 6.5" (2400 x 1080), 120Hz, HDR10+</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Câmera Traseira</th>
+                                        <td>Principal: 64MP, f/1.8, OIS<br>Ultra-wide: 12MP, f/2.2, 120°<br>Teleobjetiva: 8MP, f/2.4, zoom óptico 3x</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Câmera Frontal</th>
+                                        <td>32MP, f/2.0</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Bateria</th>
+                                        <td>5000mAh, carregamento rápido 33W</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Sistema Operacional</th>
+                                        <td>Android 13</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Conectividade</th>
+                                        <td>5G, Wi-Fi 6, Bluetooth 5.2, NFC</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Resistência</th>
+                                        <td>IP68 (resistente à água e poeira)</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Dimensões</th>
+                                        <td>160.5 x 74.8 x 8.1 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Peso</th>
+                                        <td>189g</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Cores Disponíveis</th>
+                                        <td>Preto, Azul, Prata</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Conteúdo da Embalagem</th>
+                                        <td>Smartphone, carregador 33W, cabo USB-C, fone de ouvido, capa protetora, película de proteção, extrator de chip, manual do usuário</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Garantia</th>
+                                        <td>12 meses de garantia</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                    <!-- Avaliações -->
+                    <div class="tab-pane fade" id="reviews" role="tabpanel">
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <h4 class="mb-0">Avaliações dos Clientes</h4>
+                            <button class="btn btn-primary">Escrever Avaliação</button>
+                        </div>
+                        
+                        <div class="row mb-4">
+                            <div class="col-md-4">
+                                <div class="text-center mb-4">
+                                    <h2 class="mb-0">4.5</h2>
+                                    <div class="mb-2">
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star-half-alt text-warning"></i>
+                                    </div>
+                                    <p class="text-muted">Baseado em 45 avaliações</p>
+                                </div>
+                                
+                                <div class="mb-2 d-flex align-items-center">
+                                    <div class="me-2">5 <i class="fas fa-star text-warning"></i></div>
+                                    <div class="progress flex-grow-1" style="height: 8px;">
+                                        <div class="progress-bar bg-success" style="width: 70%;"></div>
+                                    </div>
+                                    <div class="ms-2">32</div>
+                                </div>
+                                <div class="mb-2 d-flex align-items-center">
+                                    <div class="me-2">4 <i class="fas fa-star text-warning"></i></div>
+                                    <div class="progress flex-grow-1" style="height: 8px;">
+                                        <div class="progress-bar bg-success" style="width: 20%;"></div>
+                                    </div>
+                                    <div class="ms-2">9</div>
+                                </div>
+                                <div class="mb-2 d-flex align-items-center">
+                                    <div class="me-2">3 <i class="fas fa-star text-warning"></i></div>
+                                    <div class="progress flex-grow-1" style="height: 8px;">
+                                        <div class="progress-bar bg-warning" style="width: 5%;"></div>
+                                    </div>
+                                    <div class="ms-2">2</div>
+                                </div>
+                                <div class="mb-2 d-flex align-items-center">
+                                    <div class="me-2">2 <i class="fas fa-star text-warning"></i></div>
+                                    <div class="progress flex-grow-1" style="height: 8px;">
+                                        <div class="progress-bar bg-danger" style="width: 3%;"></div>
+                                    </div>
+                                    <div class="ms-2">1</div>
+                                </div>
+                                <div class="mb-2 d-flex align-items-center">
+                                    <div class="me-2">1 <i class="fas fa-star text-warning"></i></div>
+                                    <div class="progress flex-grow-1" style="height: 8px;">
+                                        <div class="progress-bar bg-danger" style="width: 2%;"></div>
+                                    </div>
+                                    <div class="ms-2">1</div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-8">
+                                <!-- Avaliação 1 -->
+                                <div class="card mb-3">
+                                    <div class="card-body">
+                                        <div class="d-flex justify-content-between mb-2">
+                                            <div>
+                                                <h5 class="mb-0">Carlos Silva</h5>
+                                                <div class="text-warning mb-1">
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                </div>
+                                            </div>
+                                            <div class="text-muted">15/07/2023</div>
+                                        </div>
+                                        <h6>Excelente smartphone!</h6>
+                                        <p>Comprei este smartphone há um mês e estou extremamente satisfeito. A câmera é incrível, a bateria dura o dia todo mesmo com uso intenso e o desempenho é excelente. A tela AMOLED é linda e o sistema operacional é muito fluido. Recomendo!</p>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div>
+                                                <span class="text-muted">Esta avaliação foi útil?</span>
+                                                <button class="btn btn-sm btn-outline-secondary ms-2">Sim (12)</button>
+                                                <button class="btn btn-sm btn-outline-secondary ms-2">Não (2)</button>
+                                            </div>
+                                            <button class="btn btn-sm btn-link">Reportar</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Avaliação 2 -->
+                                <div class="card mb-3">
+                                    <div class="card-body">
+                                        <div class="d-flex justify-content-between mb-2">
+                                            <div>
+                                                <h5 class="mb-0">Ana Oliveira</h5>
+                                                <div class="text-warning mb-1">
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="far fa-star"></i>
+                                                </div>
+                                            </div>
+                                            <div class="text-muted">02/07/2023</div>
+                                        </div>
+                                        <h6>Ótimo custo-benefício</h6>
+                                        <p>O smartphone tem um ótimo desempenho para o preço. A câmera é muito boa em ambientes bem iluminados, mas deixa um pouco a desejar em condições de pouca luz. A bateria dura bastante e o carregamento é rápido. A tela é excelente e o design é bonito. Recomendo para quem busca um bom smartphone sem gastar muito.</p>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div>
+                                                <span class="text-muted">Esta avaliação foi útil?</span>
+                                                <button class="btn btn-sm btn-outline-secondary ms-2">Sim (8)</button>
+                                                <button class="btn btn-sm btn-outline-secondary ms-2">Não (1)</button>
+                                            </div>
+                                            <button class="btn btn-sm btn-link">Reportar</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Avaliação 3 -->
+                                <div class="card">
+                                    <div class="card-body">
+                                        <div class="d-flex justify-content-between mb-2">
+                                            <div>
+                                                <h5 class="mb-0">Pedro Santos</h5>
+                                                <div class="text-warning mb-1">
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star-half-alt"></i>
+                                                </div>
+                                            </div>
+                                            <div class="text-muted">25/06/2023</div>
+                                        </div>
+                                        <h6>Superou minhas expectativas</h6>
+                                        <p>Estou impressionado com a qualidade deste smartphone. A câmera é excelente, consegue capturar detalhes incríveis mesmo em condições difíceis. O processador é potente e roda todos os aplicativos e jogos sem travamentos. A bateria dura facilmente um dia inteiro de uso intenso. O único ponto negativo é que esquenta um pouco durante jogos pesados, mas nada que comprometa a experiência.</p>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div>
+                                                <span class="text-muted">Esta avaliação foi útil?</span>
+                                                <button class="btn btn-sm btn-outline-secondary ms-2">Sim (15)</button>
+                                                <button class="btn btn-sm btn-outline-secondary ms-2">Não (0)</button>
+                                            </div>
+                                            <button class="btn btn-sm btn-link">Reportar</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="mt-3 text-center">
+                                    <button class="btn btn-outline-primary">Ver Mais Avaliações</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Produtos relacionados -->
+        <section class="mt-5">
+            <h3 class="mb-4">Produtos Relacionados</h3>
+            <div class="row g-4">
+                <!-- Produto 1 -->
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <div class="badge bg-primary position-absolute top-0 end-0 m-2">Destaque</div>
+                        <img src="https://via.placeholder.com/300x300/20c997/ffffff?text=Smartphone+MNO" class="card-img-top" alt="Smartphone MNO">
+                        <div class="card-body">
+                            <h5 class="card-title">Smartphone MNO</h5>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="fw-bold">R$ 3.499,00</span>
+                            </div>
+                            <div class="mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <span class="ms-1 text-muted">(52)</span>
+                            </div>
+                            <p class="card-text">Smartphone premium com câmera de 108MP, 256GB de armazenamento e 12GB de RAM.</p>
+                        </div>
+                        <div class="card-footer d-flex justify-content-between bg-white pt-0 border-top-0">
+                            <a href="#" class="btn btn-sm btn-outline-secondary">Detalhes</a>
+                            <button class="btn btn-sm btn-primary">Adicionar ao Carrinho</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Produto 2 -->
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <img src="https://via.placeholder.com/300x300/6f42c1/ffffff?text=Smartwatch+GHI" class="card-img-top" alt="Smartwatch GHI">
+                        <div class="card-body">
+                            <h5 class="card-title">Smartwatch GHI</h5>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="fw-bold">R$ 899,00</span>
+                            </div>
+                            <div class="mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star-half-alt text-warning"></i>
+                                <i class="far fa-star text-warning"></i>
+                                <span class="ms-1 text-muted">(27)</span>
+                            </div>
+                            <p class="card-text">Smartwatch com monitoramento cardíaco, GPS e bateria de longa duração.</p>
+                        </div>
+                        <div class="card-footer d-flex justify-content-between bg-white pt-0 border-top-0">
+                            <a href="#" class="btn btn-sm btn-outline-secondary">Detalhes</a>
+                            <button class="btn btn-sm btn-primary">Adicionar ao Carrinho</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Produto 3 -->
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <div class="badge bg-success position-absolute top-0 end-0 m-2">Novo</div>
+                        <img src="https://via.placeholder.com/300x300/dc3545/ffffff?text=Fone+de+Ouvido+DEF" class="card-img-top" alt="Fone de Ouvido DEF">
+                        <div class="card-body">
+                            <h5 class="card-title">Fone de Ouvido DEF</h5>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="fw-bold">R$ 349,90</span>
+                            </div>
+                            <div class="mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <span class="ms-1 text-muted">(18)</span>
+                            </div>
+                            <p class="card-text">Fone de ouvido sem fio com cancelamento de ruído ativo.</p>
+                        </div>
+                        <div class="card-footer d-flex justify-content-between bg-white pt-0 border-top-0">
+                            <a href="#" class="btn btn-sm btn-outline-secondary">Detalhes</a>
+                            <button class="btn btn-sm btn-primary">Adicionar ao Carrinho</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Produto 4 -->
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <img src="https://via.placeholder.com/300x300/fd7e14/ffffff?text=Carregador+Rápido" class="card-img-top" alt="Carregador Rápido">
+                        <div class="card-body">
+                            <h5 class="card-title">Carregador Rápido 33W</h5>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="fw-bold">R$ 149,90</span>
+                            </div>
+                            <div class="mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="far fa-star text-warning"></i>
+                                <span class="ms-1 text-muted">(36)</span>
+                            </div>
+                            <p class="card-text">Carregador rápido 33W compatível com smartphones e tablets.</p>
+                        </div>
+                        <div class="card-footer d-flex justify-content-between bg-white pt-0 border-top-0">
+                            <a href="#" class="btn btn-sm btn-outline-secondary">Detalhes</a>
+                            <button class="btn btn-sm btn-primary">Adicionar ao Carrinho</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <h5>TechShop</h5>
+                    <p>Sua loja de tecnologia com os melhores preços e produtos de qualidade.</p>
+                    <div class="d-flex gap-3 mt-3">
+                        <a href="#" class="text-white"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <h5>Links Rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-decoration-none text-white">Home</a></li>
+                        <li><a href="produtos.html" class="text-decoration-none text-white">Produtos</a></li>
+                        <li><a href="#" class="text-decoration-none text-white">Sobre Nós</a></li>
+                        <li><a href="#" class="text-decoration-none text-white">Contato</a></li>
+                        <li><a href="#" class="text-decoration-none text-white">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Categorias</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-decoration-none text-white">Smartphones</a></li>
+                        <li><a href="#" class="text-decoration-none text-white">Notebooks</a></li>
+                        <li><a href="#" class="text-decoration-none text-white">Tablets</a></li>
+                        <li><a href="#" class="text-decoration-none text-white">Acessórios</a></li>
+                        <li><a href="#" class="text-decoration-none text-white">Periféricos</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Contato</h5>
+                    <address>
+                        <p><i class="fas fa-map-marker-alt me-2"></i> Av. Tecnologia, 1000 - São Paulo/SP</p>
+                        <p><i class="fas fa-phone me-2"></i> (11) 1234-5678</p>
+                        <p><i class="fas fa-envelope me-2"></i> contato@techshop.com.br</p>
+                    </address>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-md-0">© 2023 TechShop. Todos os direitos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <img src="https://via.placeholder.com/300x30/ffffff/000000?text=Formas+de+Pagamento" alt="Formas de Pagamento" class="img-fluid" style="max-width: 300px;">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- JS personalizado -->
+    <script src="../js/scripts.js"></script>
+    <script>
+        // Script para controle de quantidade
+        document.addEventListener('DOMContentLoaded', function() {
+            const quantityInput = document.getElementById('quantity');
+            const decreaseBtn = document.getElementById('decreaseQuantity');
+            const increaseBtn = document.getElementById('increaseQuantity');
+            
+            decreaseBtn.addEventListener('click', function() {
+                let value = parseInt(quantityInput.value);
+                if (value > 1) {
+                    quantityInput.value = value - 1;
+                }
+            });
+            
+            increaseBtn.addEventListener('click', function() {
+                let value = parseInt(quantityInput.value);
+                quantityInput.value = value + 1;
+            });
+            
+            // Validação para aceitar apenas números
+            quantityInput.addEventListener('input', function() {
+                this.value = this.value.replace(/[^0-9]/g, '');
+                if (this.value === '' || parseInt(this.value) < 1) {
+                    this.value = 1;
+                }
+            });
+            
+            // Inicializa os thumbnails para controlar o carrossel
+            const thumbnails = document.querySelectorAll('.img-thumbnail');
+            thumbnails.forEach(thumb => {
+                thumb.addEventListener('click', function() {
+                    const slideIndex = this.getAttribute('data-bs-slide-to');
+                    const carousel = new bootstrap.Carousel(document.getElementById('productCarousel'));
+                    carousel.to(parseInt(slideIndex));
+                });
+            });
+        });
+    </script>
+</body>
+</html>
